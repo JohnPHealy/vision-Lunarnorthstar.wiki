@@ -2,3 +2,8 @@ My concept was a game which gives the player three different views--possibly bas
 
 My idea would require different cameras that turn on/off different platforms depending on the colour. It can also use Cinemachine to tint the world and really give a different feel to each colour. 
 
+I have created some rough concept sketches and plan to refine my idea over time 
+
+![](https://github.com/Lunarnorthstar/TextGames/blob/main/332B6EF8-A1B0-4E8E-847F-8C3BDAFF8DE8.jpeg?raw=true)
+
+![](https://github.com/Lunarnorthstar/TextGames/blob/main/3DC3FDF3-C70E-4776-A2C0-D9B327F61BF9.jpeg?raw=true)
