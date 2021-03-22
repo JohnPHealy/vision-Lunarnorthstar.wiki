@@ -1,0 +1,4 @@
+My concept was a game which gives the player three different views--possibly based on colour. This would allow the player to see the world from different perspectives--for example; a red view which only sees red objects, a blue view for blue objects, and a yellow view for yellow objects. This means the player can only see 1/3 of the world at a time and must navigate the world using this knowledge. I think it would make an interesting 2D puzzle platformer that forces the player to think from different points of view.
+
+My idea would require different cameras that turn on/off different platforms depending on the colour. It can also use Cinemachine to tint the world and really give a different feel to each colour. 
+
