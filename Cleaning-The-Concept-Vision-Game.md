@@ -17,7 +17,7 @@ Blue
 
 And yellow
 
-I tried to give each colour a useful function within the puzzle. Red let the player move from spawn toward the goal, but blocked them halfway. Red let them move past the point blue did, but still didn't let them reach the goal, while yellow let the player hop up and reach the end!
+I tried to give each colour a useful function within the puzzle. Blue let the player move from spawn toward the goal, but blocked them halfway. Red let them move past the point blue did, but still didn't let them reach the goal, while yellow let the player hop up and reach the end!
 
 Here are all the colours overlapping to show what it would look like:
 
