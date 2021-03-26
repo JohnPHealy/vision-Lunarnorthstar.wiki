@@ -1,6 +1,6 @@
 As I played around with the idea, I soon came to realize a few important things. First, I noted that some platforms would need to appear in all colour visions--especially the spawn point to avoid letting the player send themselves to their deaths. Secondly, I was finding it hard to balance puzzles between three different colours.
 
- To rectify both issues at once I attempted some sketches with just two colours: white and black. However the feel of the puzzles and colours disappointed me, and I scraped the white/black idea. Instead of simplifying the platforms into only two colours, I decided to add black platforms (platforms that consisted of all colours and would appear in every colour vision). 
+ To rectify both issues at once I attempted some sketches with just two colours: white and black. However the feel of the puzzles and colours disappointed me, and I scraped the white/black idea. Instead of trying to simplify the platforms into only two colours, I decided to add black platforms (platforms that consisted of all colours and would appear in every colour vision). 
 
 Using this new tactic I sketched some simple puzzles and separated the different colours into different layers:
  
