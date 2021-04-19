@@ -13,9 +13,9 @@ I started the player in a 'neutral' view where they could only see themselves an
 I added visual spice by using Postprocessing, including chromatic aberration to fit my primary colour theme. 
 
 
+***
 ## Decisions and Difficulties 
 
-***
 
 I had difficulty when I tried to code limitations to the colour switching, but in the end I was able to accomplish this goal with a little assistance from others.
 
