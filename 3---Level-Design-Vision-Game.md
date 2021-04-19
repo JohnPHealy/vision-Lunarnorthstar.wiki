@@ -19,7 +19,10 @@ I added visual spice by using Postprocessing, including bloom and chromatic aber
 
 I had difficulty coding limitations to the colour switching, but I was able to accomplish this goal with a little assistance from others.
 Other features considered but unimplemented:
+>
 •	moving platforms
+>
 •	powerups which gave the player the ability to switch an extra time
+>
 
 One feature I did add was a pause menu. Since the game relies heavily on a player’s memory it was important to make sure they had the ability to stop and think as well as reset the level if necessary.
