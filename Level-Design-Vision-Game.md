@@ -13,10 +13,12 @@ I started the player in a 'neutral' view where they could only see themselves an
 I added visual spice by using Postprocessing, including chromatic aberration to fit my primary colour theme. 
 
 
+## Decisions and Difficulties 
+
 ***
 
 I had difficulty when I tried to code limitations to the colour switching, but in the end I was able to accomplish this goal with a little assistance from others.
 
-I also considered some other features such as moving platforms and powerups which gave you the ability to switch an extra time, however I decided that these features would detract from the theme of vision and cause greater difficulty for the player. 
+I also considered some other features such as moving platforms and powerups which gave the player the ability to switch an extra time, however I decided that these features would detract from the theme of vision and cause greater difficulty for the player. 
 
 One feature I did decide to add was a pause menu. Since the game relies so heavily on a players memory it was important to make sure that they had the ability to stop and think as well as reset the level if they realized that they had done something incorrectly. 
