@@ -9,3 +9,5 @@
 [Playtesting and Final Product](https://github.com/JohnPHealy/vision-Lunarnorthstar/wiki/4---Playtesting-and-Final-Product)
 >
 [The Game (Itch.io Link)](https://lunarnorthstar.itch.io/color-switch)
+>
+[Bibliography (Sound effect)](https://freesound.org/people/Bertrof/sounds/351563/)
