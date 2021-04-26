@@ -16,10 +16,9 @@ Unimplemented feedback (didn’t fit the levels I had designed):
 >
 In addition, watching and listening to the playtesters made it clear that the correspondence between colour and number was confusing. To rectify this, I added in clearer visual UI to better display which number corresponded to which colour. I also decided to add sprites to each colour to differentiate them from one another, especially to those with colour-blindness. 
 
-In the end there were 5 total levels of scaling difficulty, each with their own strategy. 
+In the end there were 5 total levels of scaling difficulty, each with their own strategy. Here are some previews of their final looks.
 
-![Tutorial](https://github.com/Lunarnorthstar/TextGames/blob/main/Tutorial.png?raw=true)
-![Level1](https://github.com/Lunarnorthstar/TextGames/blob/main/Level1.png?raw=true)
-![Level2](https://github.com/Lunarnorthstar/TextGames/blob/main/Level2.png?raw=true)
-![Level3](https://github.com/Lunarnorthstar/TextGames/blob/main/Level3.png?raw=true)
-![Level4](https://github.com/Lunarnorthstar/TextGames/blob/main/Level4.png?raw=true)
+![Tutorial](https://github.com/Lunarnorthstar/TextGames/blob/main/TutorialFinal.PNG?raw=true)
+![Level1](https://github.com/Lunarnorthstar/TextGames/blob/main/Level1Final.PNG?raw=true)
+![Level2](https://github.com/Lunarnorthstar/TextGames/blob/main/ExampleFInal.PNG?raw=true)
+
