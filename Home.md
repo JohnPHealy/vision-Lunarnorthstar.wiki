@@ -1,3 +1,6 @@
+D19127920
+Naomi Kaufman
+
 # Navigation
 
 [The Game (Itch.io Link)](https://lunarnorthstar.itch.io/color-switch)
